@@ -30,7 +30,7 @@ I am particularly interested in **environmental data analytics, renewable energy
 [Internship Jun-Jul 2026](https://drive.google.com/drive/folders/1nzSuXBJiRU-5ofTahAl2gW90XzMTnYkz?usp=sharing)
 
 ### International Conference on Radiation Research: Its Impact on Human Health and Environment (ICRR-HHE 2026)
-*IUAC, New Delhi | October 2026*
+*Inter University Accelerator Centre, New Delhi | October 2026*
 
 - Selected for an oral presentation in the Environmental Radiation Research track, presented my work on Natural Background Radiation.
 - Received a **Travel Award** covering return airfare.
