@@ -1,169 +1,117 @@
-<div align="center">
 
-# I'm Madhur Arya!
+# Madhur Arya
 
-<div align="center">
+**Sustainability Analytics | Data Science | Environmental Research**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EA44F&center=true&vCenter=true&width=600&lines=Data+Science;TISS+Mumbai+%7C+IIT+Madras)](https://git.io/typing-svg)
-
-</div>
-
-![Profile Views](https://komarev.com/ghpvc/?username=madhur2605&color=eb4d4b&style=flat-square&label=Profile+views)
-[![Follow](https://img.shields.io/github/followers/madhur2605?label=Follow&style=flat-square&logo=github)](https://github.com/madhur2605)
-
-</div>
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [GitHub](https://github.com/madhur2605) · [Email](mailto:imadhurarya@gmail.com)
 
 ---
 
-## 🧭 About Me
+## About
 
-Third-year at TISS Mumbai (BS Analytics & Sustainability Studies), Freshman at IIT Madras (BS Data Science). Pursuing both simultaneously, which says enough about how I operate.
+Hey, I'm a fiinal-year undergrad pursuing **Analytics and Sustainability Studies at the Tata Institute of Social Sciences (TISS), Mumbai**, alongside a **BS Data Science from IIT Madras**.
 
-I work at the intersection of data science, spatial analysis, climate risk, ESG, and sustainability strategy. Not because it's a trend, but because the problems at that intersection are the ones actually worth solving — e-waste piling up in cities, flood risk that local governments can't quantify, policy indicators that don't reflect ground reality.
+My interests lie in understanding how data can inform decisions around environmental change, climate resilience, resource management and sustainable development.
 
-My approach is simple: if there's a complex problem, there's probably a dataset that can make it less complex.
+I work across data analysis, statistical methods and geospatial research, with experience applying these approaches to environmental monitoring, spatial risk assessment and urban sustainability. My recent internship research at Bhabha Atomic Research Centre involved developing a geospatial Natural Background Radiation and population exposure analytics, bringing together environmental measurements and demographic data to examine spatial exposure patterns across India.
 
----
+Beyond technical analysis, I am interested in the larger questions behind the data: how environmental evidence informs institutions, influence their response to sustainability challenges, and how analytical methods can support a more sustainable transition to reach Viksit Bharat @ 2047.
 
-## 🛠️ Tech Stack & Tools
-
-#### 🐍 Languages & Data Analysis
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-</p>
-
-#### 🗺️ Geospatial & Visualisation
-
-<p>
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
-</p>
-
-#### 🧰 Dev Tools & Environment
-
-<p>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</p>
-
-#### 🔬 Research & Sustainability Tools
-
-<p>
-  <img src="https://img.shields.io/badge/VOSviewer-1E3A5F?style=for-the-badge&logo=files&logoColor=white" />
-  <img src="https://img.shields.io/badge/Biblioshiny-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zotero-CC2936?style=for-the-badge&logo=zotero&logoColor=white" />
-</p>
-
+I am particularly interested in **environmental data analytics, renewable energy systems, sustainable transition & the intersection of technology and sustainability.**
 
 ---
 
-## 📂 Projects
+## Experience & Recognition
 
+### Bhabha Atomic Research Centre (BARC)
+*Environmental Monitoring and Assessment Division | June – July 2026*
 
-### ♻️ Credit-Based Circular Economy Model — E-Waste Recovery, Mumbai *(Working Paper)*
-> *Energy Security · Economic Opportunity · Formalisation · Sustainability Strategy · ESG · SDG Alignment*
+- Developed an India-wide Natural Background Radiation (NBR) and population exposure atlas using 45,000 gamma-dose measurements and demographic and geospatial data across 756 districts.
+- Analysed spatial exposure patterns across geology, population, and districts; developed an offline interactive decision-support dashboard.
 
-Proposed a credit-based incentive mechanism for high-value material recovery from e-waste in Mumbai. Integrated economic, social, and sustainability dimensions. Presented in a sustainability conference at IIT Bombay.
+### International Conference on Radiation Research: Its Impact on Human Health and Environment (ICRR-HHE 2026)
+*IUAC, New Delhi | October 2026*
 
-📁 **Repo:** [`ewaste-recovery-model-mumbai`](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
-
----
-
-### 🏙️ Kochi Urban Fieldwork (TISS) - Sept, 2025
-> *Primary Data · Interviews · KoboToolbox · Excel · QGIS · Mapping*
-
-Co-developed ward-level urban diagnostic indicators in association with Kochi Municipal Corporation, C-HEAD, and GIZ. Built spatial dashboards, posters, and reports to inform decision-making and urban planning.
-
-📁 **Repo:** [`Kochi-urban-diagnostics`](https://github.com/madhur2605/Kochi-urban-diagnostics)
+- Selected for an oral presentation in the Environmental Radiation Research track, presented my work on Natural Background Radiation.
+- Received a **Travel Award**.
+- Research abstract published in the *Journal of Radiation & Cancer Research*.
 
 ---
 
-### 🌧️ Spatial Rainfall Interpolation — France
-> *Python · QGIS · Excel · IDW · Kriging · Thin Plate Spline · NOAA-GSOD* data
+## Selected Projects
 
-Conducted multi-method spatial interpolation of rainfall data for France (NOAA GSOD). Evaluated IDW, Ordinary Kriging, and TPS methods using RMSE and R² metrics. Extracted station-wise time-series data and generated interpolated raster maps for climate risk communication.
+### Credit-Based Circular Economy Model: E-Waste Recovery
+*Working Paper | Under Review*
 
-📁 **Repo:** [`spatial-rainfall-interpolation`](https://github.com/madhur2605/spatial-rainfall-interpolation)
+Developed a market-based credit incentive model for recovering critical minerals from e-waste in Mumbai. Explored the relationship between material recovery, circular supply chains, informal-sector livelihoods and decarbonisation.
 
----
+Presented at the SANKET Conference, IIT Bombay (Dec 2025).
 
-### 🌊 Flood & Drought Risk Assessment — Ernakulam District
-> *Python · NetCDF · IMD Data 1974–2023 · Numpy · Pandas · Matplotlib*
+[Repository](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
 
-Analyzed 50 years of IMD gridded rainfall data for Ernakulam district to identify historical flood and drought patterns, seasonal anomalies, and risk zones. Produced time-series trend analysis and spatial risk maps.
+### Urban Sustainability Diagnostics: Kochi
+*QGIS · Power BI · Primary Research*
 
-📁 **Repo:** [`ernakulam-flood-drought-risk`](https://github.com/madhur2605/ernakulam-flood-drought-risk)
+Conducted urban field research with Kochi Municipal Corporation and institutional partners. Analysed informal waste-worker conditions, occupational safety and urban flood vulnerability using primary data and geospatial tools.
 
----
+[Repository](https://github.com/madhur2605/Kochi-urban-diagnostics)
 
-## 💼 Experience
+### Spatial Rainfall Interpolation: France
+*Python · QGIS · NOAA GSOD*
 
-| Role | Organisation | Period | Highlights |
-|---|---|---|---|
-| Management Intern | Pune International Centre | Aug–Sep 2023 | Drafted institutional newsletters · Policy briefs · Expert talk documentation |
+Compared IDW, Ordinary Kriging and Thin Plate Spline interpolation methods using station-level rainfall observations. Evaluated model performance using RMSE and R² and generated spatial rainfall surfaces.
 
----
+[Repository](https://github.com/madhur2605/spatial-rainfall-interpolation)
 
-## 🌱 Academic Fieldwork (urban + rural)
+### Flood and Drought Risk Assessment: Ernakulam
+*Python · IMD NetCDF · Statistical Analysis*
 
-| Program | Location | Year | Highlights |
-|---|---|---|---|
-| 🏙️ Urban Immersion — KMC | Kochi, Kerala | Sep 2025 | Ward-level GIS dashboards · Urban diagnostics · Presented to KMC, C-HEAD, & GIZ officials |
-| 🏘️ Rural Immersion — WOTR | Ahmednagar, MH | Jul 2024 | Team Lead · 150+ HH survey · SDG-linked Agriculture & Water |
+Analysed 50 years of gridded rainfall data (1974–2023) to examine rainfall variability, historical drought patterns and flood risk. Applied time-series analysis and extreme-value methods to assess rainfall-related risks.
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Madhur's GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhur2605&show_icons=true&theme=vue-dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhur2605&layout=compact&theme=vue-dark&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=madhur2605&theme=vue-dark&hide_border=true)
-
-</div>
+[Repository](https://github.com/madhur2605/ernakulam-flood-drought-risk)
 
 ---
 
-## 🎯 Research & Domain Interests
+## Education
 
-```
-🌍 Environmental Data Analytics           📉 Risk Assessment
-⚡ Energy Systems & Clean Transition      👨‍💻 ESG Reporting (BRSR · SASB · GRI)
-💻 Bibliometrics & Research Methods       ♻️ E-waste & Circular Economy
-🔬 Predictive Modeling                    🗺️ Spatial Analysis
-📊 Regression
-```
+**Tata Institute of Social Sciences (TISS), Mumbai**  
+BS Analytics and Sustainability Studies | Sep 2023 – May 2027
+
+**Indian Institute of Technology Madras**  
+BS Data Science and Applications | 2026 – Present
 
 ---
 
-## 📬 Let's Connect
+## Technical Skills
 
-I'm open to research collaborations, internship opportunities, and conversations on sustainability or data science.
-
-📧 **madhur.arya260@gmail.com** | 📍 **Mumbai, India**
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madhur-arya-955843233)
+| Area | Tools and Methods |
+|---|---|
+| Programming | Python, R, SQL |
+| Data Analysis | Pandas, NumPy, Excel, Statistical Analysis, Time Series Analysis |
+| Geospatial Analysis | ArcGIS Pro, QGIS, Spatial Interpolation, Remote Sensing |
+| Visualisation | Power BI, Tableau, Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, Exploratory Data Analysis, Predictive Modelling |
+| Research Tools | VOSviewer, Biblioshiny, Zotero |
 
 ---
 
-<div align="center">
-<i>"The Earth does not belong to us. We belong to the Earth." — Chief Seattle</i>
-<br><br>
-<img src="https://img.shields.io/badge/Open%20to%20Opportunities-2ea44f?style=for-the-badge" />
-</div>
+## Research Interests
+
+- Environmental Analytics
+- Renewable Energy and Sustainable Energy Transitions
+- Spatial Analysis and Environmental Monitoring
+- Climate Risk and Resilience
+- Circular Economy and Resource Recovery
+- ESG Analytics and Sustainability Reporting
+- Sustainable Development and Evidence-Based Policy
+
+---
+
+## Connect
+
+I am interested in research collaborations, analytical projects and internship opportunities across sustainability, environmental research, energy systems and data science.
+
+- **Email:** [imadhurarya@gmail.com](mailto:imadhurarya@gmail.com)
+- **LinkedIn:** [Madhur Arya](https://www.linkedin.com/in/madhur-arya-955843233/)
+- **GitHub:** [madhur2605](https://github.com/madhur2605)
+
