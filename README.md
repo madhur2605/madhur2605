@@ -3,7 +3,7 @@
 
 **Sustainability Analytics | Data Science | Environmental Research**
 
-Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [GitHub](https://github.com/madhur2605) · [Email](mailto:imadhurarya@gmail.com)
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [GitHub](https://github.com/madhur2605) · [imadhurarya@gmail.com](mailto:imadhurarya@gmail.com)
 
 ---
 
