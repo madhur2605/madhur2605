@@ -11,8 +11,6 @@ Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) 
 
 Hey, I'm a fiinal-year undergrad pursuing **Analytics and Sustainability Studies at the Tata Institute of Social Sciences (TISS), Mumbai**, alongside a **BS Data Science from IIT Madras**.
 
-My interests lie in understanding how data can inform decisions around environmental change, climate resilience, resource management and sustainable development.
-
 I work across data analysis, statistical methods and geospatial research, with experience applying these approaches to environmental monitoring, spatial risk assessment and urban sustainability. My recent internship research at Bhabha Atomic Research Centre involved developing a geospatial Natural Background Radiation and population exposure analytics, bringing together environmental measurements and demographic data to examine spatial exposure patterns across India.
 
 Beyond technical analysis, I am interested in the larger questions behind the data: how environmental evidence informs institutions, influence their response to sustainability challenges, and how analytical methods can support a more sustainable transition to reach Viksit Bharat @ 2047.
