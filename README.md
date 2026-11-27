@@ -27,12 +27,16 @@ I am particularly interested in **environmental data analytics, renewable energy
 - Developed an India-wide Natural Background Radiation (NBR) and population exposure atlas using 45,000 gamma-dose measurements and demographic and geospatial data across 756 districts.
 - Analysed spatial exposure patterns across geology, population, and districts; developed an offline interactive decision-support dashboard.
 
+[Internship Jun-Jul 2026](https://drive.google.com/drive/folders/1nzSuXBJiRU-5ofTahAl2gW90XzMTnYkz?usp=sharing)
+
 ### International Conference on Radiation Research: Its Impact on Human Health and Environment (ICRR-HHE 2026)
 *IUAC, New Delhi | October 2026*
 
 - Selected for an oral presentation in the Environmental Radiation Research track, presented my work on Natural Background Radiation.
-- Received a **Travel Award**.
-- Research abstract published in the *Journal of Radiation & Cancer Research*.
+- Received a **Travel Award** covering return airfare.
+- Research abstract published in the *Journal of Radiation & Cancer Research, Volume 17, Issue 4 (Oct-Dec 2026)*.
+
+[View Conference Photos & My Presentation](https://drive.google.com/drive/folders/1VBap6AI5wsq0Gf6BPmRFju49IZwhdgC0?usp=sharing)
 
 ---
 
