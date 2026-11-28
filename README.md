@@ -45,21 +45,18 @@ I am particularly interested in **environmental data analytics, renewable energy
 ## Selected Projects
 
 
-### Platform Competition and Environmental Risk Transfer in India's Gig Economy
+### Platform Competition & Environmental Risk Transfer in India's Gig Economy
 *Policy Research | Labour & Environment, TISS | May 2026*
 
-*Digital Labour Platforms · Gig Economy · Climate Vulnerability · Occupational Heat Stress · Monsoon Risk · Labour Precarity · Platform Governance · Decent Work · Policy Analysis*
+*Gig Economy · Platform Competition · Climate Vulnerability · Occupational Heat Stress · Monsoon Risk · Labour Precarity · Game Theory · Policy Analysis*
 
-Examined how speed-driven competition among food-delivery and quick-commerce platforms transfers environmental risks, particularly extreme heat and monsoon flooding, onto gig workers in Indian cities.
+Examined how speed-driven competition among delivery platforms shifts heat and monsoon risks onto gig workers across Indian cities.
 
-- Integrated IMD heatwave data, Fairwork India ratings, platform delivery-time promises and documented worker incidents (2022–2024) to examine patterns across **10 Indian cities**.
-- Developed an **Environmental Risk Transfer Index (2024)** combining heat exposure, delivery-speed pressure and labour-protection gaps. Delhi recorded the highest index score (0.92).
-- Applied a conceptual **game-theory and prisoner's dilemma framework** to examine competitive pressure and the incentives behind unsafe delivery expectations.
-- Proposed policy interventions including weather-linked pay floors, weather-triggered delivery-time relaxation and mandatory disclosure of weather-related worker incidents.
+- Combined IMD heatwave data, Fairwork India ratings, delivery-time promises and reported worker incidents across **10 cities (2022-2024)**.
+- Developed an exploratory **Environmental Risk Transfer Index**, integrating heat exposure, delivery-speed pressure and labour-protection gaps. Delhi ranked highest (0.92).
+- Applied a **Prisoner's Dilemma framework** to examine competitive incentives and proposed weather-linked pay, delivery-time safeguards and incident disclosure.
 
-**Research themes:** Climate adaptation · Environmental risk transfer · Occupational health and safety · Labour rights · Algorithmic management · Informal employment · Social protection · Climate justice · Evidence-based policymaking
-
-[Read my Policy Report](https://drive.google.com/drive/folders/1iBkbLz0wDDrd03luop8oid53VurpRYIs?usp=sharing)
+[Read my Policy Report](https://docs.google.com/document/d/1ngGPd4koNxS_kR8PPuqBY5_dcYB75K0s/edit?usp=sharing&ouid=105959687827775499197&rtpof=true&sd=true)
 
 
 ### Credit-Based Circular Economy Model: E-Waste Recovery
@@ -71,7 +68,21 @@ Presented at the SANKET Conference, IIT Bombay (Dec 2025).
 
 [Repository](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
 
-### Urban Sustainability Diagnostics: Kochi
+
+### Indian Production Networks & India-EU Trade (2010-2022)
+*Economic Research | Mathematical Sociology & Networks | March 2026*
+
+*Input-Output Analysis · Leontief Inverse · Production Networks · Backward & Forward Linkages · Global Value Chains · Trade Dependency · OECD TiVA · DGFT*
+
+Analysed structural changes across **50 Indian economic sectors** using OECD TiVA data and examined India's EU import dependencies using DGFT trade statistics.
+
+- Computed sectoral backward and forward linkages to identify key production hubs and structural shifts (2010-2022).
+- Mapped EU imports across 50 production sectors to assess import dependence and domestic supply-chain linkages.
+
+[Research Report](https://docs.google.com/document/d/1AXYgbUnZh29Zsea-hwVuhQH0jC98DgMx/edit?usp=sharing&ouid=105959687827775499197&rtpof=true&sd=true)
+
+
+### Urban Sustainability Observatory: Kochi
 *QGIS · Power BI · Primary Research*
 
 Conducted urban field research with Kochi Municipal Corporation and institutional partners. Analysed informal waste-worker conditions, occupational safety and urban flood vulnerability using primary data and geospatial tools.
