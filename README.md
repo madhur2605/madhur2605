@@ -42,6 +42,24 @@ I am particularly interested in **environmental data analytics, renewable energy
 
 ## Selected Projects
 
+
+### Platform Competition and Environmental Risk Transfer in India's Gig Economy
+*Policy Research | Labour & Environment, TISS | May 2026*
+
+*Digital Labour Platforms · Gig Economy · Climate Vulnerability · Occupational Heat Stress · Monsoon Risk · Labour Precarity · Platform Governance · Decent Work · Policy Analysis*
+
+Examined how speed-driven competition among food-delivery and quick-commerce platforms transfers environmental risks, particularly extreme heat and monsoon flooding, onto gig workers in Indian cities.
+
+- Integrated IMD heatwave data, Fairwork India ratings, platform delivery-time promises and documented worker incidents (2022–2024) to examine patterns across **10 Indian cities**.
+- Developed an **Environmental Risk Transfer Index (2024)** combining heat exposure, delivery-speed pressure and labour-protection gaps. Delhi recorded the highest index score (0.92).
+- Applied a conceptual **game-theory and prisoner's dilemma framework** to examine competitive pressure and the incentives behind unsafe delivery expectations.
+- Proposed policy interventions including weather-linked pay floors, weather-triggered delivery-time relaxation and mandatory disclosure of weather-related worker incidents.
+
+**Research themes:** Climate adaptation · Environmental risk transfer · Occupational health and safety · Labour rights · Algorithmic management · Informal employment · Social protection · Climate justice · Evidence-based policymaking
+
+[Read my Policy Report](https://drive.google.com/drive/folders/1iBkbLz0wDDrd03luop8oid53VurpRYIs?usp=sharing)
+
+
 ### Credit-Based Circular Economy Model: E-Waste Recovery
 *Working Paper | Under Review*
 
