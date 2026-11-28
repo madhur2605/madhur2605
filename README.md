@@ -4,7 +4,7 @@
 **Sustainability Analytics | Data Science | Environmental Research**
 
 
-Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [Email](mailto:imadhurarya@gmail.com) · [My Curriculum Vitae](https://drive.google.com/file/d/1DQGntTmrxKn59-DYio4nEDd1j5nMLY7u/view?usp=sharing)
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [imadhurarya@gmail.com](mailto:imadhurarya@gmail.com) · [My Curriculum Vitae](https://drive.google.com/file/d/1DQGntTmrxKn59-DYio4nEDd1j5nMLY7u/view?usp=sharing)
 
 
 ---
