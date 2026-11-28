@@ -45,6 +45,20 @@ I am particularly interested in **environmental data analytics, renewable energy
 ## Selected Projects
 
 
+### Credit-Based Circular Economy Model: E-Waste Recovery
+*Working Paper | Under Review | TISS | 2025–2026*
+
+*Circular Economy · Critical Mineral Recovery · E-Waste Management · Informal Sector Integration · Extended Producer Responsibility (EPR) · Resource Security · Clean Energy Transition · Material Traceability*
+
+Proposed **ReSource Credits**, a credit-based circular collection model for recovering high-value materials from Mumbai's e-waste stream, particularly lithium-ion batteries, printed circuit boards and rare-earth magnets.
+
+- Designed a decentralised collection-centre framework integrating consumers, informal collectors and authorised recyclers through financial incentives, source-level segregation and digital material traceability.
+- Explored CSR, ESG and EPR-backed financing to improve material recovery, formalise collection networks and safeguard informal livelihoods while strengthening critical-mineral supply chains.
+
+Presented at the **SANKET Conference, IIT Bombay (December 2025)**.
+[Repository](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
+
+
 ### Platform Competition & Environmental Risk Transfer in India's Gig Economy
 *Policy Research | Labour & Environment, TISS | May 2026*
 
@@ -59,14 +73,19 @@ Examined how speed-driven competition among delivery platforms shifts heat and m
 [Read my Policy Report](https://docs.google.com/document/d/1ngGPd4koNxS_kR8PPuqBY5_dcYB75K0s/edit?usp=sharing&ouid=105959687827775499197&rtpof=true&sd=true)
 
 
-### Credit-Based Circular Economy Model: E-Waste Recovery
-*Working Paper | Under Review*
 
-Developed a market-based credit incentive model for recovering critical minerals from e-waste in Mumbai. Explored the relationship between material recovery, circular supply chains, informal-sector livelihoods and decarbonisation.
+### Urban Sustainability Observatory: Kochi
+*Urban Research | TISS | September 2025*
 
-Presented at the SANKET Conference, IIT Bombay (Dec 2025).
+*Urban Sustainability · Participatory Research · KoboToolbox · Survey Design · QGIS · Spatial Analysis · Index Development · Municipal Governance*
 
-[Repository](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
+Conducted 12-day urban field research across three wards in Kochi, examining community waste management, transport, education, migration, healthcare access and grassroots governance.
+
+- Designed survey indicators and analysed primary data to develop ward-level working-condition, operational-capacity and healthcare accessibility indices.
+- Built QGIS maps and analytical outputs to identify service-delivery disparities and presented findings to Kochi Municipal Corporation and GIZ stakeholders.
+
+[Repository](https://github.com/madhur2605/Kochi-urban-diagnostics)
+
 
 
 ### Indian Production Networks & India-EU Trade (2010-2022)
@@ -81,27 +100,15 @@ Analysed structural changes across **50 Indian economic sectors** using OECD TiV
 
 [Research Report](https://docs.google.com/document/d/1AXYgbUnZh29Zsea-hwVuhQH0jC98DgMx/edit?usp=sharing&ouid=105959687827775499197&rtpof=true&sd=true)
 
-
-### Urban Sustainability Observatory: Kochi
-*QGIS · Power BI · Primary Research*
-
-Conducted urban field research with Kochi Municipal Corporation and institutional partners. Analysed informal waste-worker conditions, occupational safety and urban flood vulnerability using primary data and geospatial tools.
-
-[Repository](https://github.com/madhur2605/Kochi-urban-diagnostics)
-
 ### Spatial Rainfall Interpolation: France
 *Python · QGIS · NOAA GSOD*
 
 Compared IDW, Ordinary Kriging and Thin Plate Spline interpolation methods using station-level rainfall observations. Evaluated model performance using RMSE and R² and generated spatial rainfall surfaces.
 
-[Repository](https://github.com/madhur2605/spatial-rainfall-interpolation)
-
 ### Flood and Drought Risk Assessment: Ernakulam
 *Python · IMD NetCDF · Statistical Analysis*
 
 Analysed 50 years of gridded rainfall data (1974–2023) to examine rainfall variability, historical drought patterns and flood risk. Applied time-series analysis and extreme-value methods to assess rainfall-related risks.
-
-[Repository](https://github.com/madhur2605/ernakulam-flood-drought-risk)
 
 ---
 
