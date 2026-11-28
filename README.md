@@ -4,14 +4,14 @@
 **Sustainability Analytics | Data Science | Environmental Research**
 
 
-Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [GitHub](https://github.com/madhur2605) · [Email](mailto:imadhurarya@gmail.com) · [My Curriculum Vitae](https://drive.google.com/file/d/1DQGntTmrxKn59-DYio4nEDd1j5nMLY7u/view?usp=sharing)
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/madhur-arya-955843233/) · [Email](mailto:imadhurarya@gmail.com) · [My Curriculum Vitae](https://drive.google.com/file/d/1DQGntTmrxKn59-DYio4nEDd1j5nMLY7u/view?usp=sharing)
 
 
 ---
 
 ## About
 
-Hey, I'm a fiinal-year undergrad pursuing **Analytics and Sustainability Studies at the Tata Institute of Social Sciences (TISS), Mumbai**, alongside a **BS Data Science from IIT Madras**.
+I'm a fiinal-year undergraduate pursuing **Analytics and Sustainability Studies at the Tata Institute of Social Sciences (TISS), Mumbai**, alongside a **BS Data Science from IIT Madras**.
 
 I work across data analysis, statistical methods and geospatial research, with experience applying these approaches to environmental monitoring, spatial risk assessment and urban sustainability. My recent internship research at Bhabha Atomic Research Centre involved developing a geospatial Natural Background Radiation and population exposure analytics, bringing together environmental measurements and demographic data to examine spatial exposure patterns across India.
 
@@ -136,4 +136,5 @@ I am interested in research collaborations, analytical projects and internship o
 - **Email:** [imadhurarya@gmail.com](mailto:imadhurarya@gmail.com)
 - **LinkedIn:** [Madhur Arya](https://www.linkedin.com/in/madhur-arya-955843233/)
 - **GitHub:** [madhur2605](https://github.com/madhur2605)
+- **Resume:** [Madhur Arya](https://drive.google.com/file/d/1DQGntTmrxKn59-DYio4nEDd1j5nMLY7u/view?usp=sharing)
 
