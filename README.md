@@ -43,6 +43,12 @@ As for my dissertation, I'm researching the enabling factors for a sustainable e
 
 [Conference Photos, Presentation, & Publication](https://drive.google.com/drive/folders/1VBap6AI5wsq0Gf6BPmRFju49IZwhdgC0?usp=sharing)
 
+---
+
+## Selected Projects
+
+
+
 ### Credit-Based Circular Economy Model: E-Waste Recovery
 *Working Paper | Under Review | IIT Bombay | Jan 2026*
 
@@ -56,11 +62,6 @@ Proposed **ReSource Credits**, an incentive-based model for recovering critical 
 Presented at the **SANKET Conference, IIT Bombay (December 2025)**.
 
 [Repository](https://github.com/madhur2605/ewaste-recovery-model-mumbai)
-
----
-
-## Selected Projects
-
 
 
 ### Platform Competition & Environmental Risk Transfer in India's Gig Economy
